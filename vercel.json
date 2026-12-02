@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/info.html", "destination": "/", "permanent": true }
+  ]
+}
